@@ -6,7 +6,7 @@ export const enauczanieMcpPage = {
 <div style="background-color: #000; color: #0f0; padding: 20px; border: 3px solid #333; font-family: 'Courier New', monospace;">
     <center>
         <a href="https://github.com/Zambrzyckii/Enauczanie-mcp" target="_blank" style="text-decoration: none;" alt="eNauczanie MCP">
-            <img src="../../public/icons/patchnotes.svg" width="150" style="border: 3px ridge #0f0; margin-bottom: 10px; border-radius: 5px;">
+            <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/alakazam.gif" width="160" style="border: 3px ridge #0f0; margin-bottom: 10px; image-rendering: pixelated;">
         </a>
         <h1 style="color: #0f0; text-shadow: 2px 2px #005500; letter-spacing: 2px;">[ PROJECT: ENAUCZANIE MCP ]</h1>
         <h2 class="blink" style="color: #ff00ff;">> Making a robot read my deadlines so I don't have to_</h2>

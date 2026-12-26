@@ -6,7 +6,7 @@ export const dotfilesPage = {
 <div style="background-color: #000; color: #0f0; padding: 20px; border: 3px solid #333; font-family: 'Courier New', monospace;">
     <center>
         <a href="https://github.com/Zambrzyckii/bob-dotfiles" target="_blank" style="text-decoration: none;" alt="Bob Dotfiles">
-            <img src="../../public/screenshots/dotfiles.png" width="500" style="border: 3px ridge #0f0; margin-bottom: 10px; border-radius: 5px;">
+            <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/rayquaza.gif" width="160" style="border: 3px ridge #0f0; margin-bottom: 10px; image-rendering: pixelated;">
         </a>
         <h1 style="color: #0f0; text-shadow: 2px 2px #005500; letter-spacing: 2px;">[ /ROOT/DOTFILES ]</h1> 
         <h2 class="blink" style="color: #ff00ff;">> Show me your dotfiles, and I'll tell you who you are_</h2>

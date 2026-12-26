@@ -21,10 +21,10 @@ export function renderAbout() {
             <h3>What are my skills?</h3>
             <br>
             <ul>
-                <li><b>Frontend:</b> HTML5, CSS3, JavaScript (ES6+), Angular, React</li>
-                <li><b>Backend:</b> .NET, Python, Java</li>
-                <li><b>Database:</b> PostgreSQL, MongoDB, Redis, Azure Blob Storage</li>
-                <li><b>Others:</b> Linux, Git, Docker</li>
+                <li><b>Frontend:</b> HTML5, CSS3, TypeScript, Angular</li>
+                <li><b>Backend:</b> .NET, Python</li>
+                <li><b>Database:</b> PostgreSQL, MongoDB, Redis, S3</li>
+                <li><b>Others:</b> Linux, Git, Docker, Bash, CI/CD, Claude Code</li>
                 <li><b>Spoken Languages:</b> English - Advanced, Polish - Native</li>
             </ul>
 

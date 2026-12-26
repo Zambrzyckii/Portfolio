@@ -6,7 +6,7 @@ export const regressionPage = {
 <div style="background-color: #000; color: #0f0; padding: 20px; border: 3px solid #333; font-family: 'Courier New', monospace;">
     <center>
         <a href="https://github.com/Zambrzyckii/Regresion" target="_blank" style="text-decoration: none;" alt="Regression Engine">
-            <img src="../../public/screenshots/samples.png" width="500" style="border: 3px ridge #0f0; margin-bottom: 10px; border-radius: 5px;">
+            <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/xatu.gif" width="160" style="border: 3px ridge #0f0; margin-bottom: 10px; image-rendering: pixelated;">
         </a>
         <h1 style="color: #0f0; text-shadow: 2px 2px #005500; letter-spacing: 2px;">[ PROJECT: REGRESSION ENGINE ]</h1> 
         <h2 class="blink" style="color: #ff00ff;">> Predict the future with just one tool_</h2>

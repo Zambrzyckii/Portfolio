@@ -232,7 +232,7 @@ export const catalogPage = {
 <div class="hypno-cat-label">EXPERIMENTS</div>
 <div class="hypno-list">
     <div class="hypno-item">
-        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/milotic.gif" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/rayquaza.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Bobby dotfiles</h3>
             <p>Make your system not ugly</p>

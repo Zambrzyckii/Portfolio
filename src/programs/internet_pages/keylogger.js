@@ -5,7 +5,7 @@ export const keyloggerPage = {
     content: `
 <div style="background-color: #000; color: #0f0; padding: 20px; border: 3px solid #333; font-family: 'Courier New', monospace;">
     <center>
-        <img src="../../public/screenshots/Sonic-Hacking.jpg" width="350" style="border: 3px ridge #0f0; margin-bottom: 10px; border-radius: 5px;">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/gengar.gif" width="160" style="border: 3px ridge #0f0; margin-bottom: 10px; image-rendering: pixelated;">
         <h1 style="color: #0f0; text-shadow: 2px 2px #005500; letter-spacing: 2px;">[ PROJECT: SMART KEYLOGGER ]</h1>
         <h2 class="blink" style="color: #ff00ff;">> How to build a ghost in the machine_</h2>
     </center>
