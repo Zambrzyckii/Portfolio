@@ -10,7 +10,7 @@ export const catalogPage = {
 <div class="hypno-cat-label">Distributed Systems</div>
 <div class="hypno-list">
     <div class="hypno-item">
-        <img src="../../public/icons/skull.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/gengar.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>SMART KEYLOGGER</h3>
             <p>How to build an illegal distributed system</p>
@@ -35,7 +35,7 @@ export const catalogPage = {
         <a href="cade" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="../../public/icons/raft.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/metagross.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>RAFT</h3>
             <p>Manage control in concurrency distributed system</p>
@@ -153,7 +153,7 @@ export const catalogPage = {
         <a href="typeracer" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="../../public/icons/crud.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/chatot.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Contact List Manager</h3>
             <p>Classic CRUD project</p>
@@ -179,7 +179,7 @@ export const catalogPage = {
         <a href="catinder" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="../../public/icons/road.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/torchic.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Crossy road</h3>
             <p>Terminal arcade game</p>
@@ -194,7 +194,7 @@ export const catalogPage = {
 <div class="hypno-cat-label">CREATIVE TOOLS</div>
 <div class="hypno-list">
     <div class="hypno-item">
-        <img src="../../public/icons/terrain.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/torterra.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>3D Terrain Generator</h3>
             <p>So you can touch grass without leaving home</p>
@@ -205,7 +205,7 @@ export const catalogPage = {
         <a href="terrain" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="../../public/icons/locker.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/spiritomb.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>File locker</h3>
             <p>Lock your secrets</p>
@@ -217,7 +217,7 @@ export const catalogPage = {
     </div>
 
     <div class="hypno-item">
-        <img src="../../public/icons/regression.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/xatu.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Regression engine</h3>
             <p>Predict future with just one tool</p>
@@ -232,7 +232,7 @@ export const catalogPage = {
 <div class="hypno-cat-label">EXPERIMENTS</div>
 <div class="hypno-list">
     <div class="hypno-item">
-        <img src="../../public/icons/dotfiles.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/milotic.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Bobby dotfiles</h3>
             <p>Make your system not ugly</p>
@@ -243,7 +243,7 @@ export const catalogPage = {
         <a href="dotfiles" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="../../public/icons/patchnotes.svg" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/alakazam.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>eNauczanie MCP</h3>
             <p>Teaching a robot to check my homework</p>
@@ -259,7 +259,7 @@ export const catalogPage = {
 <div class="hypno-cat-label">WEEKEND SCRIPTS</div>
 <div class="hypno-list">
     <div class="hypno-item">
-        <img src="../../public/icons/wordle.png"" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/girafarig.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>WORDLE</h3>
             <p>Guess what</p>
@@ -270,7 +270,7 @@ export const catalogPage = {
         <a href="wordle" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="../../public/icons/parser.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/persian.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Corporate parser</h3>
             <p>Automating the boring HR stuff</p>
