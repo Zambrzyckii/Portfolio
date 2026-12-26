@@ -27,6 +27,7 @@ export const catalogPage = {
             <h3>CADE</h3>
             <p>A software factory that writes your pull requests</p>
             <div class="tech-tags">
+                <span class="tech-tag tag-frontend">Front-End</span>
                 <span class="tech-tag tag-backend">Back-end</span>
                 <span class="tech-tag tag-web">WEB / API</span>
             </div>
@@ -39,6 +40,7 @@ export const catalogPage = {
             <h3>RAFT</h3>
             <p>Manage control in concurrency distributed system</p>
             <div class="tech-tags">
+                <span class="tech-tag tag-frontend">Front-End</span>
                 <span class="tech-tag tag-backend">Back-end</span>
                 <span class="tech-tag tag-web">WEB / API</span>
             </div>
@@ -51,6 +53,7 @@ export const catalogPage = {
             <h3>Sterta</h3>
             <p>A student system rebuilt as a proper heap</p>
             <div class="tech-tags">
+                <span class="tech-tag tag-frontend">Front-End</span>
                 <span class="tech-tag tag-backend">Back-end</span>
                 <span class="tech-tag tag-web">WEB / API</span>
             </div>

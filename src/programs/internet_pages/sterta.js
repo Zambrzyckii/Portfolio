@@ -53,6 +53,8 @@ export const stertaPage = {
     <br>
 
     <center>
+        <a href="https://sterta.eti.pg.gda.pl/" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff;">VISIT STERTA</a>
+        <br><br>
         <i style="color: #555;">Copyright © 2026 Bob. <span style="color: #0f0;">Heap allocated, stack cleaned up.</span></i>
     </center>
 

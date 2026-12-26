@@ -62,12 +62,7 @@ export const auctionPage = {
     <br>
 
     <center>
-        <a href="https://github.com/Zambrzyckii/Auction" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff;">
-            ACCESS REPOSITORY
-        </a>
-        <a href="https://auction-game.com" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff; margin-left: 10px;">
-            PLAY LIVE
-        </a>
+        <a href="https://github.com/Zambrzyckii/Auction" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff;">ACCESS REPOSITORY</a> <a href="https://auction-game.com" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff; margin-left: 10px;">PLAY LIVE</a>
         <br><br>
         <i style="color: #555;">Copyright © 2026 Bob. <span style="color: #0f0;">Market is open.</span></i>
     </center>

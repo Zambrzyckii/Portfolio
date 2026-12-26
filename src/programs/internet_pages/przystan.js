@@ -30,32 +30,6 @@ export const przystanPage = {
     <h2 style="color: #ff00ff; border-bottom: 1px solid #ff00ff;">[02] Built To Be A Product</h2>
     <p style="color: #ccc;">It is not a weekend script. Przystań ships with a landing page and a waitlist, because a discussion platform needs people before it needs arguments. The backend is a layered .NET solution, the client is Angular, and every AI role can run on a free scripted mode or be switched to a real model for a presentation that needs to look alive.</p>
 
-    <div style="background: #002200; border: 1px solid #0f0; padding: 15px; margin-top: 30px;">
-        <h3 style="color: #0f0; margin-top: 0; text-align: center;">/// TECH_STACK ///</h3>
-        <table style="width: 100%; color: #ccc; font-size: 14px;">
-            <tr>
-                <td style="vertical-align: top; width: 33%;">
-                    <b style="color: #fff;">[ BACKEND ]</b><br>
-                    - .NET / C#<br>
-                    - Layered architecture<br>
-                    - PostgreSQL
-                </td>
-                <td style="vertical-align: top; width: 33%;">
-                    <b style="color: #fff;">[ FRONTEND ]</b><br>
-                    - Angular<br>
-                    - Landing + waitlist
-                </td>
-                <td style="vertical-align: top; width: 33%;">
-                    <b style="color: #fff;">[ AI ]</b><br>
-                    - Scripted / Claude / Groq<br>
-                    - Facilitator, moderator, crowd
-                </td>
-            </tr>
-        </table>
-    </div>
-
-    <br>
-
     <center>
         <a href="https://przystan.site" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff;">
             VISIT PRZYSTAN.SITE
