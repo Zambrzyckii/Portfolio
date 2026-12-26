@@ -140,7 +140,7 @@ export const catalogPage = {
         <a href="attractors" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="../../public/icons/pokeball.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/unown.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Typeracer</h3>
             <p>Real-Time Multiplayer Typing Game</p>
