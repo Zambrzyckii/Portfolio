@@ -22,6 +22,10 @@ import { catinderPage } from './internet_pages/catinder.js';
 import { claushhPage } from './internet_pages/claushh.js';
 import { enauczanieMcpPage } from './internet_pages/enauczaniemcp.js';
 import { medataPage } from './internet_pages/medata.js';
+import { cadePage } from './internet_pages/cade.js';
+import { przystanPage } from './internet_pages/przystan.js';
+import { attractorsPage } from './internet_pages/attractors.js';
+import { stertaPage } from './internet_pages/sterta.js';
 
 const routes = {
     'home': homePage,
@@ -44,6 +48,10 @@ const routes = {
     'claushh': claushhPage,
     'enauczanie': enauczanieMcpPage,
     'medata': medataPage,
+    'cade': cadePage,
+    'przystan': przystanPage,
+    'attractors': attractorsPage,
+    'sterta': stertaPage,
 };
 
 let history = [];

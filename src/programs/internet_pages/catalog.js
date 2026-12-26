@@ -22,6 +22,18 @@ export const catalogPage = {
         <a href="keylogger" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/porygon.gif" class="hypno-icon">
+        <div class="hypno-info">
+            <h3>CADE</h3>
+            <p>A software factory that writes your pull requests</p>
+            <div class="tech-tags">
+                <span class="tech-tag tag-backend">Back-end</span>
+                <span class="tech-tag tag-web">WEB / API</span>
+            </div>
+        </div>
+        <a href="cade" class="hypno-link">ACCESS</a>
+    </div>
+    <div class="hypno-item">
         <img src="../../public/icons/raft.png" class="hypno-icon">
         <div class="hypno-info">
             <h3>RAFT</h3>
@@ -34,7 +46,19 @@ export const catalogPage = {
         <a href="raft" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="https://win98icons.alexmeub.com/icons/png/entire_network_globe-0.png" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/trubbish.gif" class="hypno-icon">
+        <div class="hypno-info">
+            <h3>Sterta</h3>
+            <p>A student system rebuilt as a proper heap</p>
+            <div class="tech-tags">
+                <span class="tech-tag tag-backend">Back-end</span>
+                <span class="tech-tag tag-web">WEB / API</span>
+            </div>
+        </div>
+        <a href="sterta" class="hypno-link">ACCESS</a>
+    </div>
+    <div class="hypno-item">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/chansey.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Medata</h3>
             <p>Nine microservices walk into a lab</p>
@@ -46,7 +70,7 @@ export const catalogPage = {
         <a href="medata" class="hypno-link">ACCESS</a>
     </div>
 </div>
-    
+
 <div class="hypno-cat-label">WEBPAGE & GAMES</div>
 <div class="hypno-list">
     <div class="hypno-item">
@@ -62,6 +86,57 @@ export const catalogPage = {
         <a href="bobbyos" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/meowth.gif" class="hypno-icon">
+        <div class="hypno-info">
+            <h3>Auction</h3>
+            <p>Buy junk cheap and flip it for profit</p>
+            <div class="tech-tags">
+                <span class="tech-tag tag-frontend">Front-End</span>
+                <span class="tech-tag tag-backend">Back-end</span>
+                <span class="tech-tag tag-web">WEB / API</span>
+            </div>
+        </div>
+        <a href="auction" class="hypno-link">ACCESS</a>
+    </div>
+    <div class="hypno-item">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/wingull.gif" class="hypno-icon">
+        <div class="hypno-info">
+            <h3>Przystań</h3>
+            <p>A harbor where humans and AI argue in peace</p>
+            <div class="tech-tags">
+                <span class="tech-tag tag-frontend">Front-End</span>
+                <span class="tech-tag tag-backend">Back-end</span>
+                <span class="tech-tag tag-web">WEB / API</span>
+            </div>
+        </div>
+        <a href="przystan" class="hypno-link">ACCESS</a>
+    </div>
+    <div class="hypno-item">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/rotom.gif" class="hypno-icon">
+        <div class="hypno-info">
+            <h3>Claushh</h3>
+            <p>A whole dev machine in a browser tab</p>
+            <div class="tech-tags">
+                <span class="tech-tag tag-frontend">Front-End</span>
+                <span class="tech-tag tag-backend">Back-end</span>
+                <span class="tech-tag tag-web">WEB / API</span>
+            </div>
+        </div>
+        <a href="claushh" class="hypno-link">ACCESS</a>
+    </div>
+    <div class="hypno-item">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/butterfree.gif" class="hypno-icon">
+        <div class="hypno-info">
+            <h3>Attractors</h3>
+            <p>Chaos, but with a really good screensaver</p>
+            <div class="tech-tags">
+                <span class="tech-tag tag-frontend">Front-End</span>
+                <span class="tech-tag tag-web">WEB</span>
+            </div>
+        </div>
+        <a href="attractors" class="hypno-link">ACCESS</a>
+    </div>
+    <div class="hypno-item">
         <img src="../../public/icons/pokeball.png" class="hypno-icon">
         <div class="hypno-info">
             <h3>Typeracer</h3>
@@ -74,22 +149,6 @@ export const catalogPage = {
         </div>
         <a href="typeracer" class="hypno-link">ACCESS</a>
     </div>
-    
-    <div class="hypno-item">
-        <img src="../../public/icons/auction.png" class="hypno-icon">
-        <div class="hypno-info">
-            <h3>Auction</h3>
-            <p>Flip money online</p>
-            <div class="tech-tags">
-                <span class="tech-tag tag-frontend">Front-End</span>
-                <span class="tech-tag tag-backend">Back-end</span>
-                <span class="tech-tag tag-web">WEB / API</span>
-            </div>
-        </div>
-        <a href="auction" class="hypno-link">ACCESS</a>
-    </div>
-
-
     <div class="hypno-item">
         <img src="../../public/icons/crud.png" class="hypno-icon">
         <div class="hypno-info">
@@ -103,20 +162,8 @@ export const catalogPage = {
         </div>
         <a href="contactlist" class="hypno-link">ACCESS</a>
     </div>
-
     <div class="hypno-item">
-        <img src="../../public/icons/road.png" class="hypno-icon">
-        <div class="hypno-info">
-            <h3>Crossy road</h3>
-            <p>Terminal arcade game</p>
-            <div class="tech-tags">
-                 <span class="tech-tag tag-desktop" style="background-color: #8A2BE2;">Console</span>
-            </div>
-        </div>
-        <a href="road" class="hypno-link">ACCESS</a>
-    </div>
-    <div class="hypno-item">
-        <img src="../../public/icons/catviewer.svg" class="hypno-icon">
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/glameow.gif" class="hypno-icon">
         <div class="hypno-info">
             <h3>Catinder</h3>
             <p>Swipe right on cats, get judged back</p>
@@ -129,17 +176,15 @@ export const catalogPage = {
         <a href="catinder" class="hypno-link">ACCESS</a>
     </div>
     <div class="hypno-item">
-        <img src="../../public/icons/programs.svg" class="hypno-icon">
+        <img src="../../public/icons/road.png" class="hypno-icon">
         <div class="hypno-info">
-            <h3>Claushh</h3>
-            <p>A whole dev machine in a browser tab</p>
+            <h3>Crossy road</h3>
+            <p>Terminal arcade game</p>
             <div class="tech-tags">
-                <span class="tech-tag tag-frontend">Front-End</span>
-                <span class="tech-tag tag-backend">Back-end</span>
-                <span class="tech-tag tag-web">WEB / API</span>
+                 <span class="tech-tag tag-desktop" style="background-color: #8A2BE2;">Console</span>
             </div>
         </div>
-        <a href="claushh" class="hypno-link">ACCESS</a>
+        <a href="road" class="hypno-link">ACCESS</a>
     </div>
 </div>
 

@@ -5,7 +5,7 @@ export const homePage = {
     content: `
 
 <center><img src="https://stryvemarketing.com/wp-content/uploads/2016/04/welcome.gif" width="300"></center>
-Hello, mere mortals! I'm **Bob**, a Full-Stack Developer. My core technology stack is **.NET**, **Angular**, and **PostgreSQL**, though I also have hands-on experience with React, Python, Java, and Cloud/NoSQL solutions (MongoDB, Redis, Azure Blob Storage). While I enjoy exploring web development and modern system design, my true passion lies in crafting robust backend architectures. <br>
+Hello, mere mortals! I'm **Bob**, a Full-Stack Developer. My core technology stack is **C#**, **Angular**, and **SQL**, though I also have hands-on experience with Python, bash, and Cloud NoSQL solutions (S3, Redis). While I enjoy exploring web development and modern system design, my true passion lies in crafting robust backend architectures. <br>
 I created this site to host my scripts and not let any evil corporation erase my history!
 <br>
 

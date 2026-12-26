@@ -5,10 +5,8 @@ export const keyloggerPage = {
     content: `
 <div style="background-color: #000; color: #0f0; padding: 20px; border: 3px solid #333; font-family: 'Courier New', monospace;">
     <center>
-        <a href="https://github.com/Zambrzyckibartosz/Smart-Keylogger" target="_blank" style="text-decoration: none;" alt="Smart Keylogger">
-            <img src="../../public/screenshots/Sonic-Hacking.jpg" width="350" style="border: 3px ridge #0f0; margin-bottom: 10px; border-radius: 5px;">
-        </a>
-        <h1 style="color: #0f0; text-shadow: 2px 2px #005500; letter-spacing: 2px;">[ PROJECT: SMART KEYLOGGER ]</h1> 
+        <img src="../../public/screenshots/Sonic-Hacking.jpg" width="350" style="border: 3px ridge #0f0; margin-bottom: 10px; border-radius: 5px;">
+        <h1 style="color: #0f0; text-shadow: 2px 2px #005500; letter-spacing: 2px;">[ PROJECT: SMART KEYLOGGER ]</h1>
         <h2 class="blink" style="color: #ff00ff;">> How to build a ghost in the machine_</h2>
     </center>
 
@@ -119,10 +117,6 @@ export const keyloggerPage = {
 
     <br>
     <center>
-        <a href="https://github.com/Zambrzyckibartosz/Smart-Keylogger" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff;">
-            ACCESS REPOSITORY
-        </a>
-        <br><br>
         <i style="color: #555;">Copyright © 2025 Bob. <span style="color: #0f0;">Logs successfully captured.</span></i>
     </center>
 

@@ -1,86 +1,72 @@
 export const auctionPage = {
     title: "Auction System",
-    date: "August 5, 2026",
+    date: "November 24, 2026",
     theme: "theme-hypnospace",
     content: `
 <div style="background-color: #000; color: #0f0; padding: 20px; border: 3px solid #333; font-family: 'Courier New', monospace;">
     <center>
-        <a href="https://github.com/Zambrzyckii/Auction" target="_blank" style="text-decoration: none;" alt="Gamified Auction System">
-            <img src="../../public/icons/auction.png" width="200" style="border: 3px ridge #0f0; margin-bottom: 10px; border-radius: 5px;">
-        </a>
-        <h1 style="color: #0f0; text-shadow: 2px 2px #005500; letter-spacing: 2px;">[ PROJECT: GAMIFIED AUCTION SYSTEM ]</h1> 
-        <h2 class="blink" style="color: #ff00ff;">> Virtual economy & item flipping engine_</h2>
+        <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/meowth.gif" width="160" style="border: 3px ridge #0f0; margin-bottom: 10px; image-rendering: pixelated;">
+        <h1 style="color: #0f0; text-shadow: 2px 2px #005500; letter-spacing: 2px;">[ PROJECT: AUCTION ]</h1>
+        <h2 class="blink" style="color: #ff00ff;">> Buy junk cheap, flip it, and pay the bank back_</h2>
     </center>
 
     <hr style="border: 1px dashed #0f0;">
-    
-    <p style="color: #ccc;">> DEPLOYING MODULAR MONOLITH... SUCCESS.<br>
-    > ESTABLISHING RABBITMQ CONNECTIONS...</p>
+
+    <p style="color: #ccc;">> MARKET OPENING BELL... SUCCESS.<br>
+    > UNLEASHING 100 SCRIPTED BOTS INTO THE FLOOR...</p>
 
     <div style="background: #111; border-left: 4px solid #0f0; padding: 10px; margin-bottom: 20px;">
         <h3 style="color: #fff; margin-top: 0;">:: Project Overview ::</h3>
-        <p style="color: #ccc;">This repository contains the backend infrastructure for a gamified auction system focused on <b>item flipping</b> mechanics, insta-sell capabilities, and a robust virtual economy. The architecture is built upon the <b>Modular Monolith</b> pattern, designed for a seamless transition toward event-driven microservices.</p>
+        <p style="color: #ccc;">Auction is a browser game about buying junk cheap and flipping it for profit. You start with $300, craft items, sell them in timed auctions, bid on hidden stock in warehouse wars, borrow from the bank, run a pawnshop and gamble at roulette and blackjack. A fleet of a hundred scripted bots keeps the market moving around the clock, so the floor is never empty when you show up.</p>
     </div>
 
-    <div style="background: #002200; border: 1px solid #0f0; padding: 15px; margin-top: 30px; margin-bottom: 30px;">
-        <h3 style="color: #0f0; margin-top: 0; text-align: center;">/// ECOSYSTEM_TOPOLOGY ///</h3>
+    <h2 style="color: #ff00ff; border-bottom: 1px solid #ff00ff;">[01] The Street</h2>
+    <p style="color: #ccc;">The game is drawn in pixel art, with a 1990s street at dusk as the hub. Every building opens a canvas scene of its own, from the auction hall to the casino cage. It is a small economy with a coat of neon and CRT dust on top.</p>
+
+    <h2 style="color: #ff00ff; border-bottom: 1px solid #ff00ff;">[02] The Economy</h2>
+    <ul style="color: #ccc;">
+        <li><b style="color: #0f0;">Timed auctions with anti-sniping:</b> last-second bids do not steal the lot, they extend the clock.</li>
+        <li><b style="color: #0f0;">Warehouse wars:</b> bid on hidden stock without knowing exactly what is inside.</li>
+        <li><b style="color: #0f0;">Bank and pawnshop:</b> borrow to grow, pawn what you cannot sell.</li>
+        <li><b style="color: #0f0;">Casino:</b> roulette and blackjack for players who believe in momentum.</li>
+    </ul>
+
+    <h2 style="color: #ff00ff; border-bottom: 1px solid #ff00ff;">[03] The Architecture</h2>
+    <p style="color: #ccc;">Behind the storefronts runs a .NET 10 modular monolith on PostgreSQL with an Angular 22 client. Its nine modules never call each other directly, they talk only through integration events, with a transactional outbox on the sending side and an apply-once inbox on the receiving side. The whole thing is built to survive a bot army without dropping a coin.</p>
+
+    <div style="background: #002200; border: 1px solid #0f0; padding: 15px; margin-top: 30px;">
+        <h3 style="color: #0f0; margin-top: 0; text-align: center;">/// TECH_STACK ///</h3>
         <table style="width: 100%; color: #ccc; font-size: 14px;">
             <tr>
                 <td style="vertical-align: top; width: 33%;">
-                    <b style="color: #fff;">[ CORE SYSTEM ]</b><br>
-                    - API Gateway<br>
-                    - .NET (C#) Backend<br>
+                    <b style="color: #fff;">[ CORE ]</b><br>
+                    - C# / .NET 10<br>
+                    - Modular monolith<br>
                     - PostgreSQL
                 </td>
                 <td style="vertical-align: top; width: 33%;">
-                    <b style="color: #fff;">[ COMMUNICATION ]</b><br>
-                    - RabbitMQ Broker<br>
-                    - Event-Driven integration
+                    <b style="color: #fff;">[ CLIENT ]</b><br>
+                    - Angular 22<br>
+                    - Pixel-art canvas scenes
                 </td>
                 <td style="vertical-align: top; width: 33%;">
-                    <b style="color: #fff;">[ CLIENTS ]</b><br>
-                    - Angular UI<br>
-                    - Autonomous AI Bots
+                    <b style="color: #fff;">[ EVENTS ]</b><br>
+                    - Transactional outbox<br>
+                    - Apply-once inbox<br>
+                    - 100 scripted bots
                 </td>
             </tr>
         </table>
     </div>
 
-    <h2 style="color: #ff00ff; border-bottom: 1px solid #ff00ff;">[01] System Modules</h2>
-    <ul style="color: #ccc;">
-        <li><b style="color: #0f0;">Auctions:</b> The market hub. Driven by a full <b>CQRS</b> architectural pattern (Entity Framework Core for writes, Dapper for complex, high-performance reads).</li>
-        <li><b style="color: #0f0;">Wallets:</b> The financial fortress. Manages virtual currency, funds freezing during bidding, and strictly protects the system against <i>Double-Spend</i> attacks using the CQS pattern.</li>
-        <li><b style="color: #0f0;">Users (Identity):</b> The gatekeeper. Handles user authentication, JWT generation, and onboarding.</li>
-        <li><b style="color: #0f0;">Shared.Integration:</b> The single cross-module contact point containing global exceptions and integration event contracts (e.g., <code>BidPlacedEvent</code>).</li>
-    </ul>
-
-    <h2 style="color: #ff00ff; border-bottom: 1px solid #ff00ff;">[02] Architectural Patterns & Decisions</h2>
-    <ul style="color: #ccc;">
-        <li><span style="color: #0f0;">Pragmatic DDD:</span> Strong domain encapsulation. Entity fields are mutated exclusively via dedicated methods enforcing business rules (Behavior over Data), leveraging C# 12 Primary Constructors and locked setters.</li>
-        <li><span style="color: #0f0;">Optimistic Concurrency:</span> Financial integrity is guaranteed by EF Core's built-in concurrency token mechanism, rejecting parallel transactions via <code>DbUpdateConcurrencyException</code>.</li>
-        <li><span style="color: #0f0;">Outbox Pattern:</span> Ensures atomic persistence of domain states and events in a single transaction, mitigating the risk of message loss.</li>
-        <li><span style="color: #0f0;">Testcontainers:</span> Complete abandonment of database mocking in favor of real integration tests executed within isolated PostgreSQL Docker containers.</li>
-    </ul>
-
-    <h2 style="color: #ff00ff; border-bottom: 1px solid #ff00ff;">[03] Development Status & Roadmap</h2>
-    <h4 style="color: #fff;">> [ COMPLETED ]</h4>
-    <p style="color: #ccc; margin-top: 5px;">
-        - <b>Wallets Module (Bulletproofed):</b> Implemented safe <code>AddFunds/LockFunds</code> methods, precise <code>numeric(18,2)</code> testing, and comprehensive test coverage (Unit, Integration, Smoke).<br>
-        - <b>Identity Module (Domain):</b> Strong user encapsulation (Soft-Delete capabilities), integrated bcrypt hashing, and JWT token issuance via MediatR pipelines.
-    </p>
-
-    <h4 style="color: #fff;">> [ IN PROGRESS & TO-DO ]</h4>
-    <p style="color: #ccc; margin-top: 5px;">
-        - Automating transparent currency account (wallet) creation upon <code>UserRegisteredEvent</code>.<br>
-        - Standardizing domain events with a dedicated Background Worker for the Outbox Pattern.<br>
-        - Hooking the API directly into RabbitMQ to finalize infrastructure for autonomous trading bots.
-    </p>
-    
     <br>
-    
+
     <center>
         <a href="https://github.com/Zambrzyckii/Auction" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff;">
             ACCESS REPOSITORY
+        </a>
+        <a href="https://auction-game.com" target="_blank" style="display: inline-block; padding: 10px 20px; background: #0f0; color: #000; font-weight: bold; text-decoration: none; border: 2px solid #fff; margin-left: 10px;">
+            PLAY LIVE
         </a>
         <br><br>
         <i style="color: #555;">Copyright © 2026 Bob. <span style="color: #0f0;">Market is open.</span></i>
